@@ -1,4 +1,4 @@
-# 🛠️ DevOps Notes Wiki
+# 🛠️ DevOps Notes 
 
 Welcome to your DevOps notes repository. This wiki is organized by tool and technology, with categorized pages under each section.
 
