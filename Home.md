@@ -7,10 +7,7 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 ## 🐳 Docker
 
 - [Introduction](Docker/Introduction)
-- [Dockerfile Examples](Docker/Dockerfile-Examples)
-- [Docker Commands](Docker/Commands)
-- [Volumes and Networks](Docker/Volumes-Networks)
-- [Deploying Apps with Docker](Docker/Deployment)
+
 
 ---
 
