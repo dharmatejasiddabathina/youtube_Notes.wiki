@@ -52,7 +52,15 @@ Docker is a tool that helps you **package your application** and everything it n
 |---------------------------|------------------------------------------------------------|
 | Environment mismatch       | Docker packages **everything** in one container            |
 | Manual setup               | Only Docker needs to be installed on the host              |
-| Inconsistent deployments   | Containers are **predictable** and **reproducible**        |
+| Inconsistent deployments   | Containers are **predictable** and **reproducible**   (A container will always behave the same way, no matter where you 
+                                                                                                                                                run it.
+
+                                                                                        Example: You build a container with Python 3.10 and Flask 2.2.
+
+                                                                                      Whether you run it on your laptop, a friend’s computer, or a 
+                                                                                       cloud server — it will always start with Python 3.10 and Flask 2.2.
+
+No unexpected errors or surprises due to system differences)     |
 | Difficult scaling/migration| Easily clone and run containers anywhere                  |
 
 ---
