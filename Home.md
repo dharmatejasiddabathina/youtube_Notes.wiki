@@ -1,4 +1,4 @@
-# 🛠️ DevOps Notes 
+# 🛠️ DevOps Notes
 
 Welcome to your DevOps notes repository. This wiki is organized by tool and technology, with categorized pages under each section.
 
@@ -25,10 +25,15 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 ## ☸️ Kubernetes
 
 - [Introduction to Kubernetes](Kubernetes/Introduction)
-- [K8s Architecture](Kubernetes/Architecture)
+- [Kubernetes Architecture](Kubernetes/Architecture)
+- [Kubernetes Pods](Kubernetes/Pods)
+- [Kubernetes Services](Kubernetes/Services)
+- [Kubernetes Deployments](Kubernetes/Deployments)
+- [Kubernetes Namespaces](Kubernetes/Namespaces)
 - [K8s CLI (kubectl) Cheatsheet](Kubernetes/Kubectl-Cheatsheet)
-- [YAML Manifest Examples](Kubernetes/YAML-Examples)
+- [Kubernetes YAML Manifest Examples](Kubernetes/YAML-Examples)
 - [Helm Basics](Kubernetes/Helm)
+- [Kubernetes Troubleshooting](Kubernetes/Troubleshooting)
 
 ---
 
@@ -39,15 +44,19 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 - [Plugins and Configuration](Jenkins/Plugins-Config)
 - [Integrations (GitHub, Docker)](Jenkins/Integrations)
 - [Jenkins Troubleshooting](Jenkins/Troubleshooting)
+- [Jenkins Shared Libraries](Jenkins/Shared-Libraries)
+- [Jenkins CI/CD Pipelines](Jenkins/CI-CD-Pipelines)
 
 ---
 
 ## 🌀 Git
 
 - [Git Basics](Git/Basics)
-- [Branching Strategies](Git/Branching)
+- [Git Branching Strategies](Git/Branching)
 - [Git Commands Reference](Git/Commands)
+- [Git Workflow](Git/Workflow)
 - [GitHub Workflows](Git/GitHub-Workflows)
+- [Git Rebase vs Merge](Git/Rebase-Merge)
 
 ---
 
@@ -56,7 +65,9 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 - [Grafana Overview](Grafana/Overview)
 - [Creating Dashboards](Grafana/Dashboards)
 - [Grafana with Prometheus](Grafana/With-Prometheus)
-- [Alerting Setup](Grafana/Alerts)
+- [Grafana Alerts](Grafana/Alerts)
+- [Grafana Data Sources](Grafana/Data-Sources)
+- [Grafana Annotations](Grafana/Annotations)
 
 ---
 
@@ -64,8 +75,11 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 
 - [Prometheus Overview](Prometheus/Overview)
 - [Setting Up Prometheus](Prometheus/Setup)
-- [Writing PromQL Queries](Prometheus/PromQL)
+- [Prometheus Configuration](Prometheus/Config)
+- [Prometheus Metrics](Prometheus/Metrics)
+- [Prometheus Querying (PromQL)](Prometheus/PromQL)
 - [Prometheus Exporters](Prometheus/Exporters)
+- [Prometheus Alerting](Prometheus/Alerting)
 
 ---
 
@@ -77,6 +91,9 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 - [VPC Networking Basics](AWS/VPC)
 - [Deploying with Terraform](AWS/Terraform)
 - [Monitoring with CloudWatch](AWS/CloudWatch)
+- [AWS Lambda](AWS/Lambda)
+- [AWS CloudFormation](AWS/CloudFormation)
+- [AWS Elastic Beanstalk](AWS/Elastic-Beanstalk)
 
 ---
 
@@ -85,6 +102,9 @@ Welcome to your DevOps notes repository. This wiki is organized by tool and tech
 - [DevOps Interview Questions](General/Interview-Questions)
 - [CI/CD Overview](General/CICD)
 - [Useful CLI Tools](General/CLI-Tools)
+- [DevOps Metrics and KPIs](General/DevOps-Metrics)
+- [Monitoring and Logging](General/Monitoring-Logging)
+- [Infrastructure as Code](General/Infrastructure-as-Code)
 
 ---
 
