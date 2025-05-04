@@ -60,7 +60,7 @@ Docker is a tool that helps you **package your application** and everything it n
   Example: You build a container with Python 3.10 and Flask 2.2.
   Whether you run it on your laptop, a friend’s computer, or a 
   cloud server — it will always start with Python 3.10 and Flask 2.2.
-  No unexpected errors or surprises due to system differences**  
+  No unexpected errors or surprises due to system differences
 
 ---
 
