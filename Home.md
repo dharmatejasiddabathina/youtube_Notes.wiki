@@ -1,117 +1,82 @@
-# 🛠️ DevOps Notes
+# DevOps Notes Directory Structure
 
-Welcome to your DevOps notes repository. This wiki is organized by tool and technology, with categorized pages under each section.
+## DevOps-Notes/
+- [Docker](DevOps-Notes/Docker/)
+  - [Introduction](DevOps-Notes/Docker/Introduction/)
+  - [Architecture](DevOps-Notes/Docker/Architecture/)
+  - [Images](DevOps-Notes/Docker/Images/)
+  - [Containers](DevOps-Notes/Docker/Containers/)
+  - [Volumes](DevOps-Notes/Docker/Volumes/)
+  - [Networks](DevOps-Notes/Docker/Networks/)
+  - [Dockerfile](DevOps-Notes/Docker/Dockerfile/)
+  - [Compose](DevOps-Notes/Docker/Compose/)
+  - [Registry](DevOps-Notes/Docker/Registry/)
+  - [CLI-Commands](DevOps-Notes/Docker/CLI-Commands/)
+  - [Security](DevOps-Notes/Docker/Security/)
+  - [Logging](DevOps-Notes/Docker/Logging/)
+  - [Swarm](DevOps-Notes/Docker/Swarm/)
 
----
+- [Kubernetes](DevOps-Notes/Kubernetes/)
+  - [Introduction](DevOps-Notes/Kubernetes/Introduction/)
+  - [Architecture](DevOps-Notes/Kubernetes/Architecture/)
+  - [Pods](DevOps-Notes/Kubernetes/Pods/)
+  - [Services](DevOps-Notes/Kubernetes/Services/)
+  - [Deployments](DevOps-Notes/Kubernetes/Deployments/)
+  - [Namespaces](DevOps-Notes/Kubernetes/Namespaces/)
+  - [Kubectl-Cheatsheet](DevOps-Notes/Kubernetes/Kubectl-Cheatsheet/)
+  - [YAML-Examples](DevOps-Notes/Kubernetes/YAML-Examples/)
+  - [Helm](DevOps-Notes/Kubernetes/Helm/)
+  - [Troubleshooting](DevOps-Notes/Kubernetes/Troubleshooting/)
 
-## 🐳 Docker
+- [Jenkins](DevOps-Notes/Jenkins/)
+  - [Introduction](DevOps-Notes/Jenkins/Introduction/)
+  - [Pipeline](DevOps-Notes/Jenkins/Pipeline/)
+  - [Plugins-Config](DevOps-Notes/Jenkins/Plugins-Config/)
+  - [Integrations](DevOps-Notes/Jenkins/Integrations/)
+  - [Troubleshooting](DevOps-Notes/Jenkins/Troubleshooting/)
+  - [Shared-Libraries](DevOps-Notes/Jenkins/Shared-Libraries/)
+  - [CI-CD-Pipelines](DevOps-Notes/Jenkins/CI-CD-Pipelines/)
 
-- [Introduction to Docker](Docker/Introduction)
-- [Docker Architecture](Docker/Architecture)
-- [Docker Images](Docker/Images)
-- [Docker Containers](Docker/Containers)
-- [Docker Volumes](Docker/Volumes)
-- [Docker Networks](Docker/Networks)
-- [Dockerfile Basics](Docker/Dockerfile)
-- [Docker Compose](Docker/Compose)
-- [Docker Hub & Registries](Docker/Registry)
-- [Docker CLI Commands](Docker/CLI-Commands)
-- [Docker Security Best Practices](Docker/Security)
-- [Docker Logging](Docker/Logging)
-- [Docker Swarm](Docker/Swarm)
+- [Git](DevOps-Notes/Git/)
+  - [Basics](DevOps-Notes/Git/Basics/)
+  - [Branching](DevOps-Notes/Git/Branching/)
+  - [Commands](DevOps-Notes/Git/Commands/)
+  - [Workflow](DevOps-Notes/Git/Workflow/)
+  - [GitHub-Workflows](DevOps-Notes/Git/GitHub-Workflows/)
+  - [Rebase-Merge](DevOps-Notes/Git/Rebase-Merge/)
 
----
+- [Grafana](DevOps-Notes/Grafana/)
+  - [Overview](DevOps-Notes/Grafana/Overview/)
+  - [Dashboards](DevOps-Notes/Grafana/Dashboards/)
+  - [With-Prometheus](DevOps-Notes/Grafana/With-Prometheus/)
+  - [Alerts](DevOps-Notes/Grafana/Alerts/)
+  - [Data-Sources](DevOps-Notes/Grafana/Data-Sources/)
+  - [Annotations](DevOps-Notes/Grafana/Annotations/)
 
-## ☸️ Kubernetes
+- [Prometheus](DevOps-Notes/Prometheus/)
+  - [Overview](DevOps-Notes/Prometheus/Overview/)
+  - [Setup](DevOps-Notes/Prometheus/Setup/)
+  - [Config](DevOps-Notes/Prometheus/Config/)
+  - [Metrics](DevOps-Notes/Prometheus/Metrics/)
+  - [PromQL](DevOps-Notes/Prometheus/PromQL/)
+  - [Exporters](DevOps-Notes/Prometheus/Exporters/)
+  - [Alerting](DevOps-Notes/Prometheus/Alerting/)
 
-- [Introduction to Kubernetes](Kubernetes/Introduction)
-- [Kubernetes Architecture](Kubernetes/Architecture)
-- [Kubernetes Pods](Kubernetes/Pods)
-- [Kubernetes Services](Kubernetes/Services)
-- [Kubernetes Deployments](Kubernetes/Deployments)
-- [Kubernetes Namespaces](Kubernetes/Namespaces)
-- [K8s CLI (kubectl) Cheatsheet](Kubernetes/Kubectl-Cheatsheet)
-- [Kubernetes YAML Manifest Examples](Kubernetes/YAML-Examples)
-- [Helm Basics](Kubernetes/Helm)
-- [Kubernetes Troubleshooting](Kubernetes/Troubleshooting)
+- [AWS](DevOps-Notes/AWS/)
+  - [Core-Services](DevOps-Notes/AWS/Core-Services/)
+  - [IAM](DevOps-Notes/AWS/IAM/)
+  - [Compute-Storage](DevOps-Notes/AWS/Compute-Storage/)
+  - [VPC](DevOps-Notes/AWS/VPC/)
+  - [Terraform](DevOps-Notes/AWS/Terraform/)
+  - [CloudWatch](DevOps-Notes/AWS/CloudWatch/)
+  - [Lambda](DevOps-Notes/AWS/Lambda/)
+  - [CloudFormation](DevOps-Notes/AWS/CloudFormation/)
+  - [Elastic-Beanstalk](DevOps-Notes/AWS/Elastic-Beanstalk/)
 
----
-
-## 🔧 Jenkins
-
-- [Jenkins Introduction](Jenkins/Introduction)
-- [Pipeline as Code (Jenkinsfile)](Jenkins/Pipeline)
-- [Plugins and Configuration](Jenkins/Plugins-Config)
-- [Integrations (GitHub, Docker)](Jenkins/Integrations)
-- [Jenkins Troubleshooting](Jenkins/Troubleshooting)
-- [Jenkins Shared Libraries](Jenkins/Shared-Libraries)
-- [Jenkins CI/CD Pipelines](Jenkins/CI-CD-Pipelines)
-
----
-
-## 🌀 Git
-
-- [Git Basics](Git/Basics)
-- [Git Branching Strategies](Git/Branching)
-- [Git Commands Reference](Git/Commands)
-- [Git Workflow](Git/Workflow)
-- [GitHub Workflows](Git/GitHub-Workflows)
-- [Git Rebase vs Merge](Git/Rebase-Merge)
-
----
-
-## 📊 Grafana
-
-- [Grafana Overview](Grafana/Overview)
-- [Creating Dashboards](Grafana/Dashboards)
-- [Grafana with Prometheus](Grafana/With-Prometheus)
-- [Grafana Alerts](Grafana/Alerts)
-- [Grafana Data Sources](Grafana/Data-Sources)
-- [Grafana Annotations](Grafana/Annotations)
-
----
-
-## 📈 Prometheus
-
-- [Prometheus Overview](Prometheus/Overview)
-- [Setting Up Prometheus](Prometheus/Setup)
-- [Prometheus Configuration](Prometheus/Config)
-- [Prometheus Metrics](Prometheus/Metrics)
-- [Prometheus Querying (PromQL)](Prometheus/PromQL)
-- [Prometheus Exporters](Prometheus/Exporters)
-- [Prometheus Alerting](Prometheus/Alerting)
-
----
-
-## ☁️ AWS
-
-- [Core AWS Services](AWS/Core-Services)
-- [IAM Roles and Policies](AWS/IAM)
-- [EC2, S3, RDS Essentials](AWS/Compute-Storage)
-- [VPC Networking Basics](AWS/VPC)
-- [Deploying with Terraform](AWS/Terraform)
-- [Monitoring with CloudWatch](AWS/CloudWatch)
-- [AWS Lambda](AWS/Lambda)
-- [AWS CloudFormation](AWS/CloudFormation)
-- [AWS Elastic Beanstalk](AWS/Elastic-Beanstalk)
-
----
-
-## 📚 Other Topics
-
-- [DevOps Interview Questions](General/Interview-Questions)
-- [CI/CD Overview](General/CICD)
-- [Useful CLI Tools](General/CLI-Tools)
-- [DevOps Metrics and KPIs](General/DevOps-Metrics)
-- [Monitoring and Logging](General/Monitoring-Logging)
-- [Infrastructure as Code](General/Infrastructure-as-Code)
-
----
-
-## ✍️ How to Use This Wiki
-
-- Click on any topic to explore.
-- Use the search bar to find specific tools or commands.
-- Feel free to contribute and expand the sections.
-
----
+- [General](DevOps-Notes/General/)
+  - [Interview-Questions](DevOps-Notes/General/Interview-Questions/)
+  - [CICD](DevOps-Notes/General/CICD/)
+  - [CLI-Tools](DevOps-Notes/General/CLI-Tools/)
+  - [DevOps-Metrics](DevOps-Notes/General/DevOps-Metrics/)
+  - [Monitoring-Logging](DevOps-Notes/General/Monitoring-Logging/)
+  - [Infrastructure-as-Code](DevOps-Notes/General/Infrastructure-as-Code/)
